@@ -1,10 +1,11 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000"
+  baseURL: "https://your-backend.onrender.com/api"
 });
 
 export default API;
+
 
 export const createOrder = (amount) =>
   API.post("/orders/create", { amount });
